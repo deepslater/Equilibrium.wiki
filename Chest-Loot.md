@@ -8,4 +8,4 @@ My philosophy is to make weights clearer while keeping the loot grounded in its 
 
 ## Abandoned Mineshaft
 
-![image](https://github.com/deepslater/Equilibrium/assets/13291901/5856b0c5-6d10-4358-a5c7-ec73a214ae36)
+![image](https://github.com/deepslater/Equilibrium/assets/13291901/81dfdcb8-6077-4927-b008-83028032d906)
