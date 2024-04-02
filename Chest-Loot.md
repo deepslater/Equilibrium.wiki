@@ -4,4 +4,4 @@ Chest loot has been adjusted to create a more balanced feel. I started working u
 
 ## Simple Dungeon (Monster Room)
 
-![image](https://github.com/deepslater/Equilibrium/assets/13291901/00da3e92-5da0-4f09-81ce-16598aed0b94)
+![image](https://github.com/deepslater/Equilibrium/assets/13291901/3fbcc991-682f-40aa-85cd-e8f1d2ee948f)
