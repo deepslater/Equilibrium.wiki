@@ -1,6 +1,6 @@
 Chest loot has been adjusted to create a more balanced feel. I started working up from the initial loot chests through the Minecraft changelog, so you'll find them in that order here.
 
-My philosophy is to make weights clearer while keeping the loot grounded in its environment, so I separate pools by theme and rarity, ensuring you'll almost always get one item from each pool - generally Treasure, Tools & Resources, Food.
+My philosophy is to make weights clearer while keeping the loot grounded in its environment, so I separate pools by theme and rarity, ensuring you'll almost always get one item from each pool - generally Treasure, Tools & Resources, Food, alongside whatever themed loot I could think of.
 
 ## Simple Dungeon (Monster Room)
 
